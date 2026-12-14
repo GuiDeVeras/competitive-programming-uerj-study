@@ -1,0 +1,11 @@
+A forma usada para resolver este problema nesse código é com a técnica "BitMask"
+
+O primeiro for vai fazer a varíavel mask contar de o até 2^(n-1) - 1. O segundo for fará um loop em cada bits da variável mask (que pode ser 0 ou 1) e analisará se somará o próximo número com o atual ou concatenará com o atual.
+
+Por exemplo o número 125:
+	Mask começa com 00, depois 01, 10 e 11.
+	00 é 125
+	01 é 1 + 25
+	10 é 12 + 5
+	11 é 1 + 2 + 5
+
